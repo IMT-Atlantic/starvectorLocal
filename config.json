@@ -1,0 +1,13 @@
+{
+    "model": "encoder_decoder",
+    "epochs": 200,
+    "batch_size": 4,
+    "img_size": 512,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-5,
+    "data_dir": "trainData",
+    "checkpoint_dir": "checkpoints",
+    "augment": true,
+    "resume_from": null,
+    "notes": "Initial training run - TIF to SVG vectorization"
+}
